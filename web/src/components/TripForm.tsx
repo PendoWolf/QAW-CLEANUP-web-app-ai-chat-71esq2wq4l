@@ -40,16 +40,16 @@ export function TripForm({
       <h2 id="trip-form-heading">{heading}</h2>
       <label>
         Destination
-        <input value={destination} onChange={(e) => setDestination(e.target.value)} placeholder="Lisbon" />
+        <input data-novus-id="global-enter-trip-destination" value={destination} onChange={(e) => setDestination(e.target.value)} placeholder="Lisbon" />
       </label>
       <div className="row">
         <label>
           Start date
-          <input type="date" value={startDate} onChange={(e) => setStartDate(e.target.value)} />
+          <input data-novus-id="global-set-trip-start-date" type="date" value={startDate} onChange={(e) => setStartDate(e.target.value)} />
         </label>
         <label>
           End date
-          <input type="date" value={endDate} onChange={(e) => setEndDate(e.target.value)} />
+          <input data-novus-id="global-set-trip-end-date" type="date" value={endDate} onChange={(e) => setEndDate(e.target.value)} />
         </label>
         <label>
           Travelers
